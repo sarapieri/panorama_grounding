@@ -31,7 +31,7 @@ The project also introduces **[PanoCaps](https://huggingface.co/datasets/Panoram
 
 ---
 ## 📢 Latest Updates
-<!-- - 🚀 Our models are available on [Hugging Face](https://huggingface.co/Panorama-grounding)! -->
+- 🚀 Our models are available on [Hugging Face](https://huggingface.co/Panorama-grounding): [PANORAMA-2B](https://huggingface.co/Panorama-grounding/PANORAMA-2B) and [PANORAMA-4B](https://huggingface.co/Panorama-grounding/PANORAMA-4B)!
 - 🤗 Our data is available on Hugging Face: the [PanoCaps](https://huggingface.co/datasets/Panorama-grounding/PanoCaps) benchmark, plus the [COCONut-PanCap-Recaptioned](https://huggingface.co/datasets/Panorama-grounding/COCONut-PanCap-Recaptioned) and [MRSeg-Referring-Expressions](https://huggingface.co/datasets/Panorama-grounding/MRSeg-Referring-Expressions) training sets!
 - 💻 Training, finetuning and evaluation code released.
 
