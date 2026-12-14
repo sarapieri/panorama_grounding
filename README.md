@@ -17,6 +17,7 @@
 [![Paper](https://img.shields.io/badge/ArXiv-Paper-brown)](https://arxiv.org/abs/2609.19143)
 [![Project](https://img.shields.io/badge/HuggingFace-Project-blue)](https://huggingface.co/Panorama-grounding)
 [![Website](https://img.shields.io/badge/Web-Page-purple)](https://www.di.ens.fr/willow/research/panorama/)
+[![Demo](https://img.shields.io/badge/HuggingFace-Demo-yellow)](https://huggingface.co/spaces/ekazakos/PANORAMA)
 
 </div> 
 
@@ -31,6 +32,7 @@ The project also introduces **[PanoCaps](https://huggingface.co/datasets/Panoram
 
 ---
 ## 📢 Latest Updates
+- 🎮 Try PANORAMA in the browser with our [demo](https://huggingface.co/spaces/ekazakos/PANORAMA)!
 - 🚀 Our models are available on [Hugging Face](https://huggingface.co/Panorama-grounding): [PANORAMA-2B](https://huggingface.co/Panorama-grounding/PANORAMA-2B) and [PANORAMA-4B](https://huggingface.co/Panorama-grounding/PANORAMA-4B)!
 - 🤗 Our data is available on Hugging Face: the [PanoCaps](https://huggingface.co/datasets/Panorama-grounding/PanoCaps) benchmark, plus the [COCONut-PanCap-Recaptioned](https://huggingface.co/datasets/Panorama-grounding/COCONut-PanCap-Recaptioned) and [MRSeg-Referring-Expressions](https://huggingface.co/datasets/Panorama-grounding/MRSeg-Referring-Expressions) training sets!
 - 💻 Training, finetuning and evaluation code released.
